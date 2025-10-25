@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Marketplace",
+  "description": "A modern 'Buy & Sell' marketplace web application that leverages the Gemini API to generate compelling product descriptions. It's built with React, TypeScript, and Tailwind CSS, providing a seamless and responsive user experience for browsing, selling, and managing products.",
+  "requestFramePermissions": []
+}
